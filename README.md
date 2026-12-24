@@ -20,7 +20,8 @@
 ## 技术栈
 
 **能够独立完成**　C++17 · STL · 指针与内存 · 链表与二叉树 · 排序与堆
-**建议调试与修改**　JavaScript（浏览器扩展）· CMake · Git · Linux / WSL2
+
+**简易调试与修改**　JavaScript（浏览器扩展）· CMake · Git · Linux / WSL2
 
 ## 最近
 
